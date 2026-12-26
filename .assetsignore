@@ -1,0 +1,23 @@
+# Git and GitHub
+.git
+.github
+.gitignore
+
+# Config and tooling
+.assetsignore
+wrangler.jsonc
+.wrangler
+node_modules
+package.json
+package-lock.json
+
+# Docs and notes
+CLAUDE.md
+Readme.md
+changelog.txt
+
+# Local files and secrets
+.DS_Store
+*.log
+.env*
+.dev.vars*
