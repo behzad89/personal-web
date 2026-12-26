@@ -1,10 +1,8 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/ea807c6b-ac5b-464e-b255-c9824c44354e/deploy-status)](https://app.netlify.com/projects/behzad-valipour/deploys)
-
 # Behzad Valipour — Personal Website
 
 Portfolio for **Behzad Valipour Shokouhi**, Data & Machine Learning Engineer.
 
-**Live:** https://behzad-valipour.netlify.app
+**Live:** https://behzadvalipour.co.uk
 
 ## Stack
 
@@ -27,4 +25,4 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Pushes to `main` deploy to Netlify via GitHub Actions (`.github/workflows/ci.yml`).
+Pushes to `main` with `[deploy]` in the commit message deploy to Cloudflare Workers via GitHub Actions (`.github/workflows/ci.yml`).
