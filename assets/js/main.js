@@ -7,7 +7,7 @@
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---- Theme toggle (persisted, respects OS default) -------------------- */
+  /* ---- Theme toggle (persisted, defaults to dark) ------------------------ */
   var root = document.documentElement;
   var themeBtn = document.getElementById("theme-toggle");
 
